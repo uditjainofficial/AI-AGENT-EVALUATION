@@ -1,0 +1,17 @@
+[project]
+name = "ai-agent-evaluation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "uditjainofficial", email = "work.uditjain@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ai-agent-evaluation = "ai_agent_evaluation:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
